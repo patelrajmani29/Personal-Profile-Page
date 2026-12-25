@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;     /* Centers vertically */
+  background-color: rgb(195, 226, 239);
+}
+
+.box {
+  width: 400px;
+  height: 400px;
+  background-color: #fff;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;     /* Centers vertically */
+  box-shadow: 4px 8px 8px 0 rgba(0, 0, 0, 0.3),  0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+#image{
+    height: 130px;
+    width:130px;
+    border-radius: 50%;
+    display: flex;
+    border: 2px solid black;
+    margin-top: 20px;
+    background-image:url("sderajmani.jpg");
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+}
+#main{
+    text-align: center;
+
+}
+
+.one{
+    height: 35px;
+    width:85px;
+    background-color: blue;
+    border-color: blue;
+    color: white;
+    margin-right: 2.5px;
+    
+}
+
+.two{
+    height: 35px;
+    width:85px;
+    border-color: blue;
+    color:blue;
+    margin-left: 2.5px;
+}
+
+#main  p{
+    font-size: 17px;
+    color: rgb(40, 38, 38);
+}
